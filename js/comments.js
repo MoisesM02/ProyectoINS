@@ -157,11 +157,13 @@ $(document).ready( function (){
             <h1>${placeInfo[0].name}, ${placeInfo[0].location} </h1>
 
             <img class="img" src="data:image/jpg;base64, ${placeInfo[0].image}" />
-            <div id="rating">
+            
+            <div id="description">${placeInfo[0].info}</div>
+            <div id="rating" class="container">
              <h5>Puntuación</h5>
             <strong>${placeInfo[0].rating}/5</strong>
+           
             </div>
-            <div id="description">${placeInfo[0].info}</div>
             `;
             $('#content').html(template);
             } catch (error) {
@@ -177,7 +179,6 @@ $(document).ready( function (){
     }
 
     $('#ratingForm').on('submit', function(e){
-        return;
         e.preventDefault();
         const ratings = document.querySelectorAll('input[name="rate"]');
         let username = document.getElementById('username');

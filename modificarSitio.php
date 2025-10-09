@@ -35,12 +35,12 @@
     $datos = [];
     while ($row = mysqli_fetch_assoc($result)) {
         $datos[]=array(
-            "descripcion" => utf8_encode($row["description"]),
-            "name" => utf8_encode($row["name"]),
+            "descripcion" =>  trim($row["description"]),
+            "name" =>  ($row["name"]),
             "info" => urldecode($row["info"]),
-            "ubicacion" => utf8_encode($row["location"]),
-            "categoria" => utf8_encode($row["category"]),
-            "imgData" => utf8_encode($row["image"]),
+            "ubicacion" =>  ($row["location"]),
+            "categoria" =>  ($row["category"]),
+            "imgData" =>  ($row["image"]),
         );
     }
  ?>
@@ -94,9 +94,7 @@
             <div class="col-lg-6 col-sm-12 col-ms-8">
             <div class="form-group p-3">
                         <p><label for="description"><h4>Descripción del sitio.</h4></label></p>
-                        <textarea name="description" id="description" placeholder="Describe brevemente la información del sitio" class="form-control" cols="50">
-                        <?php echo $datos[0]['descripcion']; ?>
-                        </textarea>
+                        <textarea name="description" id="description" placeholder="Describe brevemente la información del sitio" class="form-control" cols="50"><?php echo $datos[0]['descripcion']; ?></textarea>
             </div>
             <!--Imagen-->
             <div class="form-group p-3">

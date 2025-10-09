@@ -38,12 +38,17 @@ $(document).ready(function () {
             };
            
             let url = edit === false ? 'Backend/cats-add.php' : 'Backend/cats-edit.php';
-            $.post( url, postData, function(response){
+            try {
+                $.post( url, postData, function(response){
                 console.log(response);
                 edit=false;
                 fetchTask();
                 $('#task-form').trigger('reset');
             });
+            } catch (e) {
+                console.log(e.message);
+            }
+            
             
             e.preventDefault();
     })

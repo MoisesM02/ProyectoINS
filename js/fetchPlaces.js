@@ -30,7 +30,7 @@ fetchPlaces();
                                                 ${place.description}
                                             </p>
                                             </div>
-                                            <a href ="comments.php?place=${URL}" class="btn btn-danger text-white"><i class="far fa-clone left"></i>Más INFO</a>
+                                            <a href ="comments.php?place=${URL}" class="btn btn-danger text-white"><i class="fa-regular fa-eye"></i> Más INFO</a>
                                         </div>
                                     </div>
                
