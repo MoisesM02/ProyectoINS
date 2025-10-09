@@ -1,4 +1,5 @@
 <footer class="section footer-classic context-dark bg-primary p-2"><!-- style="background: #2d3246;" -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
         <div class="container">
           <div class="row row-30">
             <div class="col-md-4 col-xl-5">
@@ -28,9 +29,14 @@
           </div>
         </div>
         <div class="row no-gutters social-container">
-          <div class="col"><a class="social-inner" href="#"><span class="icon mdi mdi-facebook"></span><span>Facebook</span></a></div>
-          <div class="col"><a class="social-inner" href="#"><span class="icon mdi mdi-instagram"></span><span>instagram</span></a></div>
-          <div class="col"><a class="social-inner" href="#"><span class="icon mdi mdi-twitter"></span><span>twitter</span></a></div>
-          <div class="col"><a class="social-inner" href="#"><span class="icon mdi mdi-youtube-play"></span><span>google</span></a></div>
+          <div class="col"><a class="social-inner" href="#"><i class="fab fa-facebook-f"></i></a></div>
+          <div class="col"><a class="social-inner" href="#"><i class="fab fa-instagram"></i></a></div>
+          <div class="col"><a class="social-inner" href="#"><i class="fab fa-twitter"></i></a></div>
+          <div class="col"><a class="social-inner" href="#"><i class="fab fa-google"></i></a></div>
         </div>
       </footer>
+     <style>
+      social-inner i {
+        font-size: clamp(24px, 4vw, 40px); /* tamaño flexible: min 24px, máx 40px */
+      }
+     </style>

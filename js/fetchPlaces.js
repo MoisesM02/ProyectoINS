@@ -23,7 +23,7 @@ fetchPlaces();
                 
                                     <div class="text-white text-center d-flex align-items-center card-bg py-5 px-4">
                                         <div>
-                                            <h5 class="text-white" ><i class="fas fa-chart-pie"></i>${place.location} </h5>
+                                            <h5 class="text-white">${place.location} </h5>
                                             <h3 class="card-title pt-2"><strong>${place.name}</strong></h3>
                                             <div class="line-clamp"> 
                                             <p>

@@ -1,4 +1,4 @@
 <?php
-    $connection = mysqli_connect('localhost', 'usuario', 'contraseña', 'test');
+    $connection = mysqli_connect('localhost', 'root', 'contraseña', 'test');
    echo (!$connection) ? "Connection Failed" : "";
 ?>
