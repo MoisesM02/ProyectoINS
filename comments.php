@@ -40,9 +40,9 @@
 session_start();
 
 ?>
-<div id="content"> </div>
+<div id="content" class="mt-5"> </div>
 <div class="container">
-            <form id="ratingForm">
+     <form id="ratingForm">
                 <input type="hidden" id="place" name="nombre" value="<?php echo $_GET['place'];?>">
                 <div class="star_content">
                     <input name="rate" value="1" type="radio" class="star"> </input> 
@@ -52,7 +52,8 @@ session_start();
                     <input name="rate" value="5" type="radio" class="star"> </input>
                 </div><br><br>
                 <button type="submit" name="submitRatingStar" class="btn btn-danger">Enviar Puntuación</button>
-            </form><br><br>
+            </form>
+            <br><br>
 
     <br><br>
 </div>
