@@ -22,7 +22,7 @@
               </dl>
               <dl class="contact-list">
                 <dt style="color: #FFF">Teléfono:</dt>
-                <dd><a href="#">1234-5678</a> <span style="color: #FFF">or</span> <a href="">9876-5432</a>
+                <dd><a class="telephone-number" href="#">1234-5678</a> <span style="color: #FFF">or</span> <a href="" class="telephone-number">9876-5432</a>
                 </dd>
               </dl>
             </div>
