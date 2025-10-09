@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 	$password = hash('sha512', $password);
 
 	try {
-		$conexion = new PDO('mysql:host=localhost;dbname=test', 'usuario', 'contraseña');
+		$conexion = new PDO('mysql:host=localhost;dbname=test', 'root', 'Mdvlinux23');
 	} catch (PDOException $e) {
 		echo "Error:" . $e->getMessage();;
 	}

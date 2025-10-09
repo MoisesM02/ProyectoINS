@@ -20,7 +20,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 		$errores .= '<li> Fill the data correctly </li>';
 	} else {
 		try {
-			$conexion = new PDO('mysql:host=localhost;dbname=test', 'usuario', 'contraseña');
+			$conexion = new PDO('mysql:host=localhost;dbname=test', 'root', 'Mdvlinux23');
 		} catch (PDOException $e) {
 			echo "Error: " . $e->getMessage();
 		}

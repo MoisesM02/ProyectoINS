@@ -30,76 +30,73 @@
       display: none;
         }
 </style>  
-<nav class="navbar  navbar-expand-sm navbar-dark bg-primary">
+<nav class="navbar navbar-expand-sm navbar-dark bg-primary">
   <a class="navbar-brand" href="#" style="font-size: 130%;">El Salvador</a>
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
   </button>
 
-  <div class="collapse navbar-collapse mr-0 pr-0" id="navbarSupportedContent">
-    <ul class="navbar-nav mr-1">
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+    <!-- Menú alineado a la izquierda -->
+    <ul class="navbar-nav mr-auto">
       <li class="nav-item">
         <a class="nav-link" href="catsES.php">Categorías</a>
       </li>
-        
- 
-      <?php session_start(); 
 
+      <?php 
+      session_start(); 
       if(isset($_SESSION['usuario'])){
         echo "
-        <li class='nav-item'>
-              <a class='nav-link' href='cerrarSesion.php'>Cerrar Sesión</a>
-        </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='cerrarSesion.php'>Cerrar Sesión</a>
+          </li>
         ";
 
         if(isset($_SESSION['rolid']) && $_SESSION['rolid'] == 1){
-          echo"
-          <li class=\"nav-item dropdown\">
-          <a class=\"nav-link dropdown-toggle\" id=\"navbarDropdown\" role=\"button\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">
-            Gestionar
-          </a>
-          <div class=\"dropdown-menu\" aria-labelledby=\"navbarDropdown\">
-                <a class=\"dropdown-item\"  href=\"addSites.php\">Añadir Sitios</a>
-                <a class=\"dropdown-item\" href=\"editSitios.php\">Modificar Sitios</a>
-                <a class=\"dropdown-item\" href=\"editCats.php\">Crear Categorías</a>
-                
-         </div>
+          echo "
+          <li class='nav-item dropdown'>
+            <a class='nav-link dropdown-toggle' id='navbarDropdown' role='button' data-toggle='dropdown' aria-haspopup='true' aria-expanded='false'>
+              Gestionar
+            </a>
+            <div class='dropdown-menu' aria-labelledby='navbarDropdown'>
+              <a class='dropdown-item' href='addSites.php'>Añadir Sitios</a>
+              <a class='dropdown-item' href='editSitios.php'>Modificar Sitios</a>
+              <a class='dropdown-item' href='editCats.php'>Crear Categorías</a>
+            </div>
           </li>
           ";
-        }else{
-          echo "";
         }
-        }else{
-          echo"
-          
-                  <li class=\"nav-item\">
-                  <a class=\"nav-link\"  href=\"login.php\">Iniciar Sesión</a>
-                  </li>
-                  <li class=\"nav-item\">
-                  <a class=\"nav-link\" href=\"registro.php\">Registrarse</a>
-                  </li>
-          ";
-       } 
-      ?>
-
-      <div class="d-flex justify-content-end container-fluid">
-      <?php 
-      include('Backend/db.php');
-      if (isset($_SESSION['usuario']))
-      {
-        //$usuario = mysqli_real_escape_string($connection, utf8_decode($_SESSION['usuario']));
-        $usuario = $_SESSION['usuario'];
+      } else {
         echo "
-        <li class=\"nav-item\">
-        <a class=\"nav-link\">$usuario</a>
-        </li>";
-
-        echo "<img src=\"Fotos/user3.png\" style=\"width:3%; float:right; position: relative;\">";
+          <li class='nav-item'>
+            <a class='nav-link' href='login.php'>Iniciar Sesión</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='registro.php'>Registrarse</a>
+          </li>
+        ";
       }
       ?>
-      </div>
+    </ul>
+
+    <!-- Usuario alineado a la derecha -->
+    <?php 
+    include('Backend/db.php');
+    if (isset($_SESSION['usuario'])) {
+      $usuario = $_SESSION['usuario'];
+      echo "
+      <div class='d-flex align-items-center'>
+        <span class='nav-link text-white mb-0'>$usuario</span>
+        <img src='Fotos/user3.png' class='ml-2' style='width:32px; height:32px; border-radius:50%;'>
+      </div>";
+    }
+    ?>
   </div>
 </nav>
+
 <!--Carousel Wrapper-->
 <div id="carousel-example-2" class="carousel slide carousel-fade" data-ride="carousel">
   <!--Indicators-->
