@@ -24,6 +24,7 @@ $(document).ready(function () {
             }
         })
     }
+    
     //Guardar la info del lugar en la base de datos
     $('#addPlaces').submit(function(e){
         e.preventDefault();

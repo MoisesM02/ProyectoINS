@@ -133,9 +133,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 			<?php endif; ?>
 			<center>
 			<br><br>			
-			<center>
-			<a href="recuperarcontraseña.php" class="float-left">Olvidé mi contraseña</a>
-			</center>
+			
 			<style type="text/css">
 				.float-left{
 					color: #008FFF;
